@@ -1,0 +1,19 @@
+{
+  "maxSellAmount": 2000,
+  "maxTradeFee": 0.5,
+  "balanceSafetyFactor": 2,
+  "chain": [
+   {
+      "id": 56,
+      "inputAddress": "0x55d398326f99059fF775485246999027B3197955",
+      "outputAddress": "0x47474747477b199288bF72a1D702f7Fe0Fb1DEeA",
+      "path": "USDT:WLFI",
+      "tokenAmount": 1000,
+      "tokenMinAmount": 1.005,
+      "slippage": "0.001",
+      "tokenSymbol": "WLFI",
+      "category": "linear",
+      "side": "Sell"
+    }
+  ]
+}
